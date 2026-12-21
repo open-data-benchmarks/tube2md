@@ -1,0 +1,15 @@
+{
+  "name": "tube2md",
+  "version": "0.1.0",
+  "description": "100% free, zero-key YouTube & podcast RSS transcript-to-clean-Markdown CLI & MCP server merging fragmented captions into chaptered paragraphs (-70 to -85% tokens).",
+  "contextFileName": "skills/youtube-to-markdown/SKILL.md",
+  "mcpServers": {
+    "tube2md": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/bin/cli.js",
+        "mcp"
+      ]
+    }
+  }
+}
