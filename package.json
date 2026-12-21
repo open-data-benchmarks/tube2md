@@ -1,0 +1,48 @@
+{
+  "name": "tube2md",
+  "version": "0.1.0",
+  "description": "100% free, zero-key YouTube & podcast RSS transcript-to-clean-Markdown CLI & MCP server merging fragmented captions into chaptered paragraphs (-70 to -85% tokens).",
+  "type": "module",
+  "mcpName": "io.github.open-data-benchmarks/tube2md",
+  "bin": {
+    "tube2md": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "assets/",
+    "gemini-extension.json",
+    "glama.json",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/test_node.mjs"
+  },
+  "keywords": [
+    "youtube-transcript",
+    "youtube-to-markdown",
+    "podcast-rss",
+    "subtitles",
+    "captions",
+    "rag",
+    "mcp",
+    "mcp-server",
+    "cli",
+    "nodejs",
+    "python",
+    "ai-agents"
+  ],
+  "author": "Open Data Benchmarks <tools@bestdataapi.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/open-data-benchmarks/tube2md.git"
+  },
+  "homepage": "https://everyinfra.com/app?ref=d2-mag-tube2md-b2",
+  "engines": {
+    "node": ">=18"
+  }
+}
