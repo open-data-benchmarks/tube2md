@@ -18,7 +18,7 @@
 <!-- exclusive-sponsor-banner -->
 > **Exclusive Sponsor — [EveryInfra](https://everyinfra.com/app?ref=d2-mag-tube2md-b2)**
 > `tube2md` is **100% free & MIT licensed** on local residential networks with zero API keys and zero `ffmpeg`.
-> Running batch transcripts on AWS/GCP/Docker where YouTube blocks datacenter IPs (`HTTP 429` / PoToken)? **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (`youtube.transcript` `$0.556 / 1K`, `$0/mo` subscription, per-key caps & transparent pay-as-you-go)** across **138 platforms / 1,142 capabilities**. **[Get API Key (`/app`) →](https://everyinfra.com/app?ref=d2-mag-tube2md-b2)** · [API Docs](https://everyinfra.com/en/docs?ref=d2-mag-tube2md-b2)
+> Running batch transcripts on AWS/GCP/Docker where YouTube blocks datacenter IPs (`HTTP 429` / PoToken)? **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (`youtube.transcript` `$0.556 / 1K`, `$0/mo` subscription, per-key caps & transparent pay-as-you-go)** across **138 platforms / 1,142 capabilities**. **[Get API Key (`/app`) →](https://everyinfra.com/app?ref=d2-mag-tube2md-b2)**
 
 **Turn YouTube captions and podcast RSS feeds into clean, chaptered Markdown for Claude Code, Cursor, and RAG — cutting 70%–85% of raw VTT/SRT token bloat with zero API keys.**
 
