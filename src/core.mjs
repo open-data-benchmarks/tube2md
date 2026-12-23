@@ -1,4 +1,4 @@
-const APP_URL = "https://everyinfra.com/app?ref=d2-mag-tube2md-b2";
+const APP_URL = "https://everyinfra.com/app?ref=d2-mag-tube2md-b2&ui_locales=en";
 const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36";
 
 export function estTokens(s) { return Math.max(1, Math.ceil((s || "").length / 4)); }

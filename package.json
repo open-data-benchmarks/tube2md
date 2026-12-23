@@ -41,7 +41,7 @@
     "type": "git",
     "url": "git+https://github.com/open-data-benchmarks/tube2md.git"
   },
-  "homepage": "https://everyinfra.com/app?ref=d2-mag-tube2md-b2",
+  "homepage": "https://everyinfra.com/app?ref=d2-mag-tube2md-b2&ui_locales=en",
   "engines": {
     "node": ">=18"
   }
