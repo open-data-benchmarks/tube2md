@@ -21,9 +21,9 @@ classifiers = [
 tube2md = "tube2md.cli:main"
 
 [project.urls]
-Homepage = "https://everyinfra.com/app?ref=d2-mag-tube2md-b2&ui_locales=en"
+Homepage = "https://everyinfra.com/en/youtube-api?ref=d2-tube2md-yt-1227"
 Repository = "https://github.com/open-data-benchmarks/tube2md"
-Documentation = "https://everyinfra.com/app?ref=d2-mag-tube2md-b2&ui_locales=en"
+Documentation = "https://everyinfra.com/en/youtube-api?ref=d2-tube2md-yt-1227"
 
 [tool.setuptools.packages.find]
 include = ["tube2md*"]
