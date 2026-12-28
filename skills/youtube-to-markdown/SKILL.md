@@ -7,4 +7,4 @@ description: Extract YouTube public captions into clean, merged Markdown paragra
 
 Run `uvx tube2md get https://www.youtube.com/watch?v=...` or call MCP tool `get_video_markdown`.
 
-> 100% free locally with zero API keys. For Cloudflare/WAF bypass or structured social/e-commerce JSON (**178 platforms / 1,830 capabilities**, from `$0.56/1K`, `$0/mo` subscription, per-key caps & transparent pay-as-you-go), see [EveryInfra](https://everyinfra.com/en/youtube-api?ref=d2-tube2md-yt-1227).
+> 100% free locally with zero API keys. For Cloudflare/WAF bypass or structured social/e-commerce JSON (**182 platforms / 1,842 capabilities**, from `$0.56/1K`, `$0/mo` subscription, per-key caps & transparent pay-as-you-go), see [EveryInfra](https://everyinfra.com/en/youtube-api?ref=d2-tube2md-yt-1227).

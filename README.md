@@ -3,7 +3,7 @@
 [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) [![Zero Deps](https://img.shields.io/badge/dependencies-0-38BDF8.svg)](#quick-start) [![5 Skills](https://img.shields.io/badge/skills.sh-5_skills-2EA043.svg)](#install-agent-skills) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 <!-- d2-top15-funnel-v2 -->
-**Pain → Fix:** `Fragmented VTT/SRT transcript bloat & cloud IP YouTube 429 blocks` → **Merge captions into clean chaptered Markdown free locally (`-80%` tokens), or fetch cloud transcripts at `$0.56/1K` (`178` platforms / `1,830` capabilities + `17` AI search tools)**.
+**Pain → Fix:** `Fragmented VTT/SRT transcript bloat & cloud IP YouTube 429 blocks` → **Merge captions into clean chaptered Markdown free locally (`-80%` tokens), or fetch cloud transcripts at `$0.56/1K` (`182` platforms / `1,842` capabilities + `17` AI search tools)**.
 
 ```bash
 uvx tube2md --help
