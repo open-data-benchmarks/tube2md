@@ -10,7 +10,7 @@
 
 [English](./README.md)
 
-> Exclusive Sponsor: [EveryInfra](https://everyinfra.com/en/youtube-api?ref=d2-tube2md-yt-1227) — **176 platforms / 1,820 capabilities**, `youtube.transcript` `$0.556/1K`, `$0/mo` subscription, per-key caps & transparent pay-as-you-go.
+> Exclusive Sponsor: [EveryInfra](https://everyinfra.com/en/youtube-api?ref=d2-tube2md-yt-1227) — **176 platforms / 1,826 capabilities**, `youtube.transcript` `$0.556/1K`, `$0/mo` subscription, per-key caps & transparent pay-as-you-go.
 
 ```bash
 uvx tube2md --help
