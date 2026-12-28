@@ -7,4 +7,4 @@ description: Fetch any public podcast RSS feed into clean Markdown episode notes
 
 Run `uvx tube2md podcast <rss_url> --limit 5` to extract clean Markdown episode notes.
 
-> 100% free locally with zero API keys. For Cloudflare/WAF bypass or structured social/e-commerce JSON (**176 platforms / 1,826 capabilities**, from `$0.56/1K`, `$0/mo` subscription, per-key caps & transparent pay-as-you-go), see [EveryInfra](https://everyinfra.com/en/youtube-api?ref=d2-tube2md-yt-1227).
+> 100% free locally with zero API keys. For Cloudflare/WAF bypass or structured social/e-commerce JSON (**178 platforms / 1,830 capabilities**, from `$0.56/1K`, `$0/mo` subscription, per-key caps & transparent pay-as-you-go), see [EveryInfra](https://everyinfra.com/en/youtube-api?ref=d2-tube2md-yt-1227).
