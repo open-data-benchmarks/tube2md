@@ -66,7 +66,7 @@ export function startMcpServer() {
     let msg;
     try { msg = JSON.parse(s); } catch { return; }
     const id = msg.id ?? null;
-    if (msg.method === "initialize") return send({ jsonrpc: "2.0", id, result: { protocolVersion: "2024-11-05", capabilities: { tools: {} }, serverInfo: { name: "tube2md", version: "0.1.0" } } });
+    if (msg.method === "initialize") return send({ jsonrpc: "2.0", id, result: { protocolVersion: "2025-11-25", capabilities: { tools: {} }, serverInfo: { name: "tube2md", version: "0.1.0" } } });
     if (msg.method === "notifications/initialized") return;
     if (msg.method === "tools/list") return send({ jsonrpc: "2.0", id, result: { tools: TOOLS } });
     if (msg.method === "tools/call") {
